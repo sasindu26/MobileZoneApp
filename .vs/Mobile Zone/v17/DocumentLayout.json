@@ -1,0 +1,179 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2FE58522-3D25-4E8C-89F1-3B5F02583E1A}|Mobile Zone.csproj|c:\\users\\administrator\\desktop\\mobile zone\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FE58522-3D25-4E8C-89F1-3B5F02583E1A}|Mobile Zone.csproj|solutionrelative:customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FE58522-3D25-4E8C-89F1-3B5F02583E1A}|Mobile Zone.csproj|C:\\Users\\Administrator\\Desktop\\Mobile Zone\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2FE58522-3D25-4E8C-89F1-3B5F02583E1A}|Mobile Zone.csproj|solutionrelative:customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FE58522-3D25-4E8C-89F1-3B5F02583E1A}|Mobile Zone.csproj|C:\\Users\\Administrator\\Desktop\\Mobile Zone\\mobilephone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FE58522-3D25-4E8C-89F1-3B5F02583E1A}|Mobile Zone.csproj|solutionrelative:mobilephone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FE58522-3D25-4E8C-89F1-3B5F02583E1A}|Mobile Zone.csproj|C:\\Users\\Administrator\\Desktop\\Mobile Zone\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FE58522-3D25-4E8C-89F1-3B5F02583E1A}|Mobile Zone.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FE58522-3D25-4E8C-89F1-3B5F02583E1A}|Mobile Zone.csproj|C:\\Users\\Administrator\\Desktop\\Mobile Zone\\mobilephone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2FE58522-3D25-4E8C-89F1-3B5F02583E1A}|Mobile Zone.csproj|solutionrelative:mobilephone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FE58522-3D25-4E8C-89F1-3B5F02583E1A}|Mobile Zone.csproj|C:\\Users\\Administrator\\Desktop\\Mobile Zone\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2FE58522-3D25-4E8C-89F1-3B5F02583E1A}|Mobile Zone.csproj|solutionrelative:home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Mobile Zone||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FE58522-3D25-4E8C-89F1-3B5F02583E1A}|Mobile Zone.csproj|C:\\Users\\Administrator\\Desktop\\Mobile Zone\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FE58522-3D25-4E8C-89F1-3B5F02583E1A}|Mobile Zone.csproj|solutionrelative:home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FE58522-3D25-4E8C-89F1-3B5F02583E1A}|Mobile Zone.csproj|C:\\Users\\Administrator\\Desktop\\Mobile Zone\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2FE58522-3D25-4E8C-89F1-3B5F02583E1A}|Mobile Zone.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FE58522-3D25-4E8C-89F1-3B5F02583E1A}|Mobile Zone.csproj|C:\\Users\\Administrator\\Desktop\\Mobile Zone\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FE58522-3D25-4E8C-89F1-3B5F02583E1A}|Mobile Zone.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\Customer.cs",
+              "RelativeDocumentMoniker": "Customer.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\Customer.cs",
+              "RelativeToolTip": "Customer.cs",
+              "ViewState": "AQIAAH4AAAAAAAAAAAAUwIoAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-05T14:14:38.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Customer.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\Customer.cs",
+              "RelativeDocumentMoniker": "Customer.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\Customer.cs [Design]",
+              "RelativeToolTip": "Customer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-05T14:14:27.35Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-05T13:37:17.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MobilePhone.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\MobilePhone.cs",
+              "RelativeDocumentMoniker": "MobilePhone.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\MobilePhone.cs",
+              "RelativeToolTip": "MobilePhone.cs",
+              "ViewState": "AQIAAJAAAAAAAAAAAAAkwKsAAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-05T13:32:12.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MobilePhone.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\MobilePhone.cs",
+              "RelativeDocumentMoniker": "MobilePhone.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\MobilePhone.cs [Design]",
+              "RelativeToolTip": "MobilePhone.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-05T13:32:10.572Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Home.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\Home.cs",
+              "RelativeDocumentMoniker": "Home.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\Home.cs",
+              "RelativeToolTip": "Home.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-05T03:53:46.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Mobile Zone",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\Mobile Zone.csproj",
+              "RelativeDocumentMoniker": "Mobile Zone.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\Mobile Zone.csproj",
+              "RelativeToolTip": "Mobile Zone.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-05-05T03:52:25.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Home.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\Home.cs",
+              "RelativeDocumentMoniker": "Home.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\Home.cs [Design]",
+              "RelativeToolTip": "Home.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-05T03:44:29.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "login.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\login.cs",
+              "RelativeDocumentMoniker": "login.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\login.cs",
+              "RelativeToolTip": "login.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAqwBUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-05T03:42:11.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\login.cs",
+              "RelativeDocumentMoniker": "login.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Mobile Zone\\login.cs [Design]",
+              "RelativeToolTip": "login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-05T02:33:44.493Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
